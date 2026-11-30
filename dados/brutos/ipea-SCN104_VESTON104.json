@@ -1,7 +1,7 @@
 {
  "fonte": "Ipeadata",
  "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='SCN104_VESTON104')",
- "coleta": "2026-11-23T22:19:35Z",
+ "coleta": "2026-11-30T22:50:55Z",
  "dados": [
   {
    "SERCODIGO": "SCN104_VESTON104",

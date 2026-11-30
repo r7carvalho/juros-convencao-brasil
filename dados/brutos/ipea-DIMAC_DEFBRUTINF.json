@@ -1,7 +1,7 @@
 {
  "fonte": "Ipeadata",
  "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='DIMAC_DEFBRUTINF')",
- "coleta": "2026-11-23T22:29:48Z",
+ "coleta": "2026-11-30T22:51:08Z",
  "dados": [
   {
    "SERCODIGO": "DIMAC_DEFBRUTINF",

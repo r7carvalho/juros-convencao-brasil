@@ -1,7 +1,7 @@
 {
  "fonte": "Ipeadata",
  "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='DIMAC_CFINVLQTOT')",
- "coleta": "2026-11-23T22:27:47Z",
+ "coleta": "2026-11-30T22:51:07Z",
  "dados": [
   {
    "SERCODIGO": "DIMAC_CFINVLQTOT",

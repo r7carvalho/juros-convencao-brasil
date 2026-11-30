@@ -4,7 +4,7 @@
  "descricao": "Meios de pagamento M2, nova série, saldo (conferir)",
  "pagina": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=27810",
  "url_api": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.27810/dados?formato=json",
- "coleta": "2026-11-23T21:37:54Z",
+ "coleta": "2026-11-30T22:46:14Z",
  "dados": [
   {
    "data": "01/08/2001",
@@ -1200,19 +1200,23 @@
   },
   {
    "data": "01/06/2026",
-   "valor": "7719912810"
+   "valor": "7720484557"
   },
   {
    "data": "01/07/2026",
-   "valor": "7737572166"
+   "valor": "7737572631"
   },
   {
    "data": "01/08/2026",
-   "valor": "7804873388"
+   "valor": "7804838586"
   },
   {
    "data": "01/09/2026",
-   "valor": "7870395191"
+   "valor": "7876587639"
+  },
+  {
+   "data": "01/10/2026",
+   "valor": "7910949081"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "fonte": "Ipeadata",
  "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='DIMAC_CFDPRCTR')",
- "coleta": "2026-11-23T22:19:38Z",
+ "coleta": "2026-11-30T22:50:58Z",
  "dados": [
   {
    "SERCODIGO": "DIMAC_CFDPRCTR",

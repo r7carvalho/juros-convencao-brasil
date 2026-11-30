@@ -4,7 +4,7 @@
  "descricao": "Dólar comercial PTAX venda, diário (R$/US$)",
  "pagina": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=1",
  "url_api": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json",
- "coleta": "2026-11-23T21:34:42Z",
+ "coleta": "2026-11-30T22:43:57Z",
  "dados": [
   {
    "data": "28/11/1984",
@@ -42085,6 +42085,26 @@
   {
    "data": "23/11/2026",
    "valor": "5.9708"
+  },
+  {
+   "data": "24/11/2026",
+   "valor": "5.8573"
+  },
+  {
+   "data": "25/11/2026",
+   "valor": "5.8825"
+  },
+  {
+   "data": "26/11/2026",
+   "valor": "5.7446"
+  },
+  {
+   "data": "27/11/2026",
+   "valor": "5.5430"
+  },
+  {
+   "data": "30/11/2026",
+   "valor": "5.5501"
   }
  ]
 }

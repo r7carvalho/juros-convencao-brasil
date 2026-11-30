@@ -1,107 +1,101 @@
 {
- "inicio": "2026-11-02T14:42:12Z",
+ "inicio": "2026-11-30T22:40:34Z",
  "ok": [
   {
    "grupo": "sgs",
    "nome": "432 Selic meta definida pelo Copom (% a.a.)",
    "arquivo": "dados/brutos/sgs-432.json",
-   "registros": 10107
+   "registros": 10142
   },
   {
    "grupo": "sgs",
    "nome": "11 Selic over diária (% a.d.)",
    "arquivo": "dados/brutos/sgs-11.json",
-   "registros": 10131
+   "registros": 10150
   },
   {
    "grupo": "sgs",
    "nome": "4189 Selic acumulada no mês anualizada base 252 (% a.a.)",
    "arquivo": "dados/brutos/sgs-4189.json",
-   "registros": 483
+   "registros": 484
   },
   {
    "grupo": "sgs",
    "nome": "4390 Selic acumulada no mês (% a.m.)",
    "arquivo": "dados/brutos/sgs-4390.json",
-   "registros": 483
+   "registros": 484
   },
   {
    "grupo": "sgs",
    "nome": "12 CDI diário (% a.d.)",
    "arquivo": "dados/brutos/sgs-12.json",
-   "registros": 10173
+   "registros": 10191
   },
   {
    "grupo": "sgs",
    "nome": "4391 CDI acumulado no mês (% a.m.)",
    "arquivo": "dados/brutos/sgs-4391.json",
-   "registros": 483
-  },
-  {
-   "grupo": "sgs",
-   "nome": "433 IPCA, variação mensal (%)",
-   "arquivo": "dados/brutos/sgs-433.json",
-   "registros": 561
+   "registros": 484
   },
   {
    "grupo": "sgs",
    "nome": "13522 IPCA, variação acumulada em 12 meses (%)",
    "arquivo": "dados/brutos/sgs-13522.json",
-   "registros": 550
+   "registros": 551
   },
   {
    "grupo": "sgs",
    "nome": "11428 IPCA, itens livres, variação mensal (%)",
    "arquivo": "dados/brutos/sgs-11428.json",
-   "registros": 429
+   "registros": 430
   },
   {
    "grupo": "sgs",
    "nome": "4449 IPCA, preços monitorados, variação mensal (%)",
    "arquivo": "dados/brutos/sgs-4449.json",
-   "registros": 429
+   "registros": 430
   },
   {
    "grupo": "sgs",
    "nome": "1635 IPCA, alimentação e bebidas, variação mensal (%) (conferir)",
    "arquivo": "dados/brutos/sgs-1635.json",
-   "registros": 428
+   "registros": 429
   },
   {
    "grupo": "sgs",
    "nome": "10844 IPCA, serviços, variação mensal (%) (conferir)",
    "arquivo": "dados/brutos/sgs-10844.json",
-   "registros": 429
+   "registros": 430
   },
   {
    "grupo": "sgs",
    "nome": "4447 IPCA, comercializáveis, variação mensal (%) (conferir)",
    "arquivo": "dados/brutos/sgs-4447.json",
-   "registros": 429
+   "registros": 430
   },
   {
    "grupo": "sgs",
    "nome": "4448 IPCA, não comercializáveis, variação mensal (%) (conferir)",
    "arquivo": "dados/brutos/sgs-4448.json",
-   "registros": 429
+   "registros": 430
   },
   {
    "grupo": "sgs",
    "nome": "11426 IPCA, núcleo por exclusão EX0, variação mensal (%) (conferir)",
    "arquivo": "dados/brutos/sgs-11426.json",
-   "registros": 429
+   "registros": 430
   },
   {
    "grupo": "sgs",
    "nome": "4466 IPCA, núcleo médias aparadas com suavização, variação mensal (%) (conferir)",
    "arquivo": "dados/brutos/sgs-4466.json",
-   "registros": 418
+   "registros": 419
   },
   {
    "grupo": "sgs",
    "nome": "189 IGP-M, variação mensal (%)",
    "arquivo": "dados/brutos/sgs-189.json",
-   "registros": 449
+   "registros": 450
   },
   {
    "grupo": "sgs",
@@ -113,49 +107,49 @@
    "grupo": "sgs",
    "nome": "1 Dólar comercial PTAX venda, diário (R$/US$)",
    "arquivo": "dados/brutos/sgs-1.json",
-   "registros": 10506
+   "registros": 10525
   },
   {
    "grupo": "sgs",
    "nome": "3698 Dólar PTAX venda, média mensal (R$/US$)",
    "arquivo": "dados/brutos/sgs-3698.json",
-   "registros": 561
+   "registros": 562
   },
   {
    "grupo": "sgs",
    "nome": "11752 Taxa de câmbio real efetiva, IPCA, índice jun/1994=100",
    "arquivo": "dados/brutos/sgs-11752.json",
-   "registros": 463
+   "registros": 464
   },
   {
    "grupo": "sgs",
    "nome": "3546 Reservas internacionais, conceito liquidez, mensal (US$ milhões)",
    "arquivo": "dados/brutos/sgs-3546.json",
-   "registros": 561
+   "registros": 562
   },
   {
    "grupo": "sgs",
    "nome": "13762 Dívida bruta do governo geral, % do PIB (conceito BCB)",
    "arquivo": "dados/brutos/sgs-13762.json",
-   "registros": 238
+   "registros": 239
   },
   {
    "grupo": "sgs",
    "nome": "4513 Dívida líquida do setor público consolidado, % do PIB",
    "arquivo": "dados/brutos/sgs-4513.json",
-   "registros": 298
+   "registros": 299
   },
   {
    "grupo": "sgs",
    "nome": "5793 NFSP primária do setor público consolidado, 12 meses, % do PIB",
    "arquivo": "dados/brutos/sgs-5793.json",
-   "registros": 287
+   "registros": 288
   },
   {
    "grupo": "sgs",
    "nome": "5727 NFSP nominal do setor público consolidado, 12 meses, % do PIB",
    "arquivo": "dados/brutos/sgs-5727.json",
-   "registros": 287
+   "registros": 288
   },
   {
    "grupo": "sgs",
@@ -167,61 +161,73 @@
    "grupo": "sgs",
    "nome": "4382 PIB acumulado dos últimos 12 meses, valores correntes (R$ milhões)",
    "arquivo": "dados/brutos/sgs-4382.json",
-   "registros": 440
+   "registros": 441
   },
   {
    "grupo": "sgs",
    "nome": "4380 PIB mensal, valores correntes (R$ milhões)",
    "arquivo": "dados/brutos/sgs-4380.json",
-   "registros": 440
+   "registros": 441
   },
   {
    "grupo": "sgs",
    "nome": "24364 IBC-Br com ajuste sazonal, índice",
    "arquivo": "dados/brutos/sgs-24364.json",
-   "registros": 284
+   "registros": 285
   },
   {
    "grupo": "sgs",
    "nome": "20539 Saldo da carteira de crédito, total (R$ milhões)",
    "arquivo": "dados/brutos/sgs-20539.json",
-   "registros": 460
+   "registros": 461
   },
   {
    "grupo": "sgs",
    "nome": "20593 Saldo da carteira de crédito com recursos direcionados, total (R$ milhões)",
    "arquivo": "dados/brutos/sgs-20593.json",
-   "registros": 235
+   "registros": 236
   },
   {
    "grupo": "sgs",
    "nome": "20542 Saldo da carteira de crédito com recursos livres, total (R$ milhões) (conferir)",
    "arquivo": "dados/brutos/sgs-20542.json",
-   "registros": 235
+   "registros": 236
   },
   {
    "grupo": "sgs",
    "nome": "20783 Spread médio das operações de crédito, total (p.p.)",
    "arquivo": "dados/brutos/sgs-20783.json",
-   "registros": 187
+   "registros": 188
   },
   {
    "grupo": "sgs",
    "nome": "20714 Taxa média de juros das operações de crédito, total (% a.a.) (conferir)",
    "arquivo": "dados/brutos/sgs-20714.json",
-   "registros": 187
+   "registros": 188
   },
   {
    "grupo": "sgs",
    "nome": "27815 Base monetária ampliada?, saldo em fim de período (R$ mil) (conferir)",
    "arquivo": "dados/brutos/sgs-27815.json",
+   "registros": 299
+  },
+  {
+   "grupo": "sgs",
+   "nome": "1788 Base monetária restrita, saldo em fim de período (R$ mil)",
+   "arquivo": "dados/brutos/sgs-1788.json",
+   "registros": 562
+  },
+  {
+   "grupo": "sgs",
+   "nome": "27791 Meios de pagamento M1, nova série, saldo (conferir)",
+   "arquivo": "dados/brutos/sgs-27791.json",
    "registros": 298
   },
   {
    "grupo": "sgs",
-   "nome": "1788 Base monetária restrita, saldo em fim de período (R$ milhões) (conferir)",
-   "arquivo": "dados/brutos/sgs-1788.json",
-   "registros": 561
+   "nome": "27810 Meios de pagamento M2, nova série, saldo (conferir)",
+   "arquivo": "dados/brutos/sgs-27810.json",
+   "registros": 303
   },
   {
    "grupo": "sgs",
@@ -233,31 +239,37 @@
    "grupo": "sgs",
    "nome": "1828 Recolhimentos compulsórios, saldo (conferir)",
    "arquivo": "dados/brutos/sgs-1828.json",
-   "registros": 387
+   "registros": 388
   },
   {
    "grupo": "sgs",
    "nome": "1847 Recolhimento compulsório sobre recursos à vista, saldo (conferir)",
    "arquivo": "dados/brutos/sgs-1847.json",
-   "registros": 560
+   "registros": 561
   },
   {
    "grupo": "sgs",
-   "nome": "1849 Recolhimento compulsório sobre depósitos de poupança, saldo (conferir)",
+   "nome": "1848 Recolhimento compulsório sobre depósitos a prazo, saldo (conferir)",
+   "arquivo": "dados/brutos/sgs-1848.json",
+   "registros": 388
+  },
+  {
+   "grupo": "sgs",
+   "nome": "1849 Recolhimento compulsório sobre recursos à vista em espécie, não remunerado, saldo (catálogo de dados abertos do BCB)",
    "arquivo": "dados/brutos/sgs-1849.json",
-   "registros": 387
+   "registros": 388
   },
   {
    "grupo": "sgs",
    "nome": "28964 Base monetária ampliada, depósitos voluntários remunerados, saldo (conferir)",
    "arquivo": "dados/brutos/sgs-28964.json",
-   "registros": 60
+   "registros": 61
   },
   {
    "grupo": "sgs",
    "nome": "1178 Selic anualizada base 252, diária (% a.a.)",
    "arquivo": "dados/brutos/sgs-1178.json",
-   "registros": 10131
+   "registros": 10150
   },
   {
    "grupo": "sgs",
@@ -269,19 +281,115 @@
    "grupo": "sgs",
    "nome": "27572 Taxa de longo prazo, TLP (% a.a.) (conferir)",
    "arquivo": "dados/brutos/sgs-27572.json",
-   "registros": 107
+   "registros": 108
   },
   {
    "grupo": "sgs",
    "nome": "24369 Taxa de desocupação, PNAD Contínua (%) (conferir)",
    "arquivo": "dados/brutos/sgs-24369.json",
-   "registros": 175
+   "registros": 176
   },
   {
    "grupo": "sgs",
    "nome": "7326 PIB, variação real anual (%) (conferir)",
    "arquivo": "dados/brutos/sgs-7326.json",
    "registros": 46
+  },
+  {
+   "grupo": "focus",
+   "nome": "anuais_ipca",
+   "arquivo": "dados/brutos/focus-anuais_ipca.json",
+   "registros": 48962
+  },
+  {
+   "grupo": "focus",
+   "nome": "anuais_selic",
+   "arquivo": "dados/brutos/focus-anuais_selic.json",
+   "registros": 39862
+  },
+  {
+   "grupo": "focus",
+   "nome": "anuais_pib",
+   "arquivo": "dados/brutos/focus-anuais_pib.json",
+   "registros": 40010
+  },
+  {
+   "grupo": "focus",
+   "nome": "inflacao_12m",
+   "arquivo": "dados/brutos/focus-inflacao_12m.json",
+   "registros": 19030
+  },
+  {
+   "grupo": "focus",
+   "nome": "anuais_cambio",
+   "arquivo": "dados/brutos/focus-anuais_cambio.json",
+   "registros": 39685
+  },
+  {
+   "grupo": "sidra",
+   "nome": "pib_trimestral_correntes",
+   "arquivo": "dados/brutos/sidra-pib_trimestral_correntes.json",
+   "registros": 2806
+  },
+  {
+   "grupo": "sidra",
+   "nome": "pib_trimestral_volume",
+   "arquivo": "dados/brutos/sidra-pib_trimestral_volume.json",
+   "registros": 2684
+  },
+  {
+   "grupo": "sidra",
+   "nome": "pib_trimestral_volume_dessaz",
+   "arquivo": "dados/brutos/sidra-pib_trimestral_volume_dessaz.json",
+   "registros": 2562
+  },
+  {
+   "grupo": "sidra",
+   "nome": "pib_trimestral_taxas",
+   "arquivo": "dados/brutos/sidra-pib_trimestral_taxas.json",
+   "registros": 10736
+  },
+  {
+   "grupo": "sidra",
+   "nome": "ipca_grupos_2020_hoje",
+   "arquivo": "dados/brutos/sidra-ipca_grupos_2020_hoje.json",
+   "registros": 2460
+  },
+  {
+   "grupo": "sidra",
+   "nome": "ipca_grupos_2012_2019",
+   "arquivo": "dados/brutos/sidra-ipca_grupos_2012_2019.json",
+   "registros": 2880
+  },
+  {
+   "grupo": "sidra",
+   "nome": "ipca_grupos_2006_2011",
+   "arquivo": "dados/brutos/sidra-ipca_grupos_2006_2011.json",
+   "registros": 1980
+  },
+  {
+   "grupo": "sidra",
+   "nome": "pnad_desocupacao",
+   "arquivo": "dados/brutos/sidra-pnad_desocupacao.json",
+   "registros": 59
+  },
+  {
+   "grupo": "sidra",
+   "nome": "pnad_rendimento_real",
+   "arquivo": "dados/brutos/sidra-pnad_rendimento_real.json",
+   "registros": 51
+  },
+  {
+   "grupo": "bis",
+   "nome": "politica_monetaria",
+   "arquivo": "dados/brutos/bis-politica_monetaria.csv",
+   "registros": 10593
+  },
+  {
+   "grupo": "bis",
+   "nome": "cpi",
+   "arquivo": "dados/brutos/bis-cpi.csv",
+   "registros": 16484
   },
   {
    "grupo": "ipea",
@@ -294,6 +402,42 @@
    "nome": "JPM366_EMBI366",
    "arquivo": "dados/brutos/ipea-JPM366_EMBI366.json",
    "registros": 10126
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_CFELCTOT",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFELCTOT.json",
+   "registros": 79
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_CFELCMQEQ",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFELCMQEQ.json",
+   "registros": 79
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_CFRCP",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFRCP.json",
+   "registros": 79
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_CFINVLQMQEQ",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFINVLQMQEQ.json",
+   "registros": 79
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_CFINVBRMQEQ",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFINVBRMQEQ.json",
+   "registros": 46
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_CFDPRTOT",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFDPRTOT.json",
+   "registros": 79
   },
   {
    "grupo": "ipea",
@@ -536,61 +680,241 @@
    "registros": 46
   },
   {
-   "grupo": "sidra",
-   "nome": "pib_trimestral_correntes",
-   "arquivo": "dados/brutos/sidra-pib_trimestral_correntes.json",
-   "registros": 2806
+   "grupo": "ipea",
+   "nome": "DIMAC_CFDPROUT",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFDPROUT.json",
+   "registros": 46
   },
   {
-   "grupo": "sidra",
-   "nome": "pib_trimestral_volume",
-   "arquivo": "dados/brutos/sidra-pib_trimestral_volume.json",
-   "registros": 2684
+   "grupo": "ipea",
+   "nome": "DIMAC_CFELCCTR",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFELCCTR.json",
+   "registros": 79
   },
   {
-   "grupo": "sidra",
-   "nome": "pib_trimestral_volume_dessaz",
-   "arquivo": "dados/brutos/sidra-pib_trimestral_volume_dessaz.json",
-   "registros": 2562
+   "grupo": "ipea",
+   "nome": "DIMAC_CFELCOUT",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFELCOUT.json",
+   "registros": 79
   },
   {
-   "grupo": "sidra",
-   "nome": "pib_trimestral_taxas",
-   "arquivo": "dados/brutos/sidra-pib_trimestral_taxas.json",
-   "registros": 10736
+   "grupo": "ipea",
+   "nome": "DIMAC_CFINVBRCTR",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFINVBRCTR.json",
+   "registros": 46
   },
   {
-   "grupo": "sidra",
-   "nome": "ipca_grupos_2020_hoje",
-   "arquivo": "dados/brutos/sidra-ipca_grupos_2020_hoje.json",
-   "registros": 2430
+   "grupo": "ipea",
+   "nome": "DIMAC_CFINVBROUT",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFINVBROUT.json",
+   "registros": 46
   },
   {
-   "grupo": "sidra",
-   "nome": "ipca_grupos_2012_2019",
-   "arquivo": "dados/brutos/sidra-ipca_grupos_2012_2019.json",
-   "registros": 2880
+   "grupo": "ipea",
+   "nome": "DIMAC_CFINVBRTOT",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFINVBRTOT.json",
+   "registros": 46
   },
   {
-   "grupo": "sidra",
-   "nome": "ipca_grupos_2006_2011",
-   "arquivo": "dados/brutos/sidra-ipca_grupos_2006_2011.json",
-   "registros": 1980
+   "grupo": "ipea",
+   "nome": "DIMAC_CFINVLQCTR",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFINVLQCTR.json",
+   "registros": 79
   },
   {
-   "grupo": "sidra",
-   "nome": "pnad_desocupacao",
-   "arquivo": "dados/brutos/sidra-pnad_desocupacao.json",
-   "registros": 58
+   "grupo": "ipea",
+   "nome": "DIMAC_CFINVLQOUT",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFINVLQOUT.json",
+   "registros": 79
   },
   {
-   "grupo": "sidra",
-   "nome": "pnad_rendimento_real",
-   "arquivo": "dados/brutos/sidra-pnad_rendimento_real.json",
-   "registros": 50
+   "grupo": "ipea",
+   "nome": "DIMAC_CFINVLQTOT",
+   "arquivo": "dados/brutos/ipea-DIMAC_CFINVLQTOT.json",
+   "registros": 79
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_DEFBRUTINF",
+   "arquivo": "dados/brutos/ipea-DIMAC_DEFBRUTINF.json",
+   "registros": 74
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_ECFLIQCONSTNRESINF",
+   "arquivo": "dados/brutos/ipea-DIMAC_ECFLIQCONSTNRESINF.json",
+   "registros": 75
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_ECFLIQCONSTTOT",
+   "arquivo": "dados/brutos/ipea-DIMAC_ECFLIQCONSTTOT.json",
+   "registros": 75
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_ECFLIQMAQE",
+   "arquivo": "dados/brutos/ipea-DIMAC_ECFLIQMAQE.json",
+   "registros": 75
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_ECFLIQTOT",
+   "arquivo": "dados/brutos/ipea-DIMAC_ECFLIQTOT.json",
+   "registros": 77
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_ECFLIQTOT12",
+   "arquivo": "dados/brutos/ipea-DIMAC_ECFLIQTOT12.json",
+   "registros": 528
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_IBRUTINFCR",
+   "arquivo": "dados/brutos/ipea-DIMAC_IBRUTINFCR.json",
+   "registros": 74
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_IBRUTINFCT",
+   "arquivo": "dados/brutos/ipea-DIMAC_IBRUTINFCT.json",
+   "registros": 74
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_ILIQCONSTNRESINF",
+   "arquivo": "dados/brutos/ipea-DIMAC_ILIQCONSTNRESINF.json",
+   "registros": 75
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_ILIQCONSTRES",
+   "arquivo": "dados/brutos/ipea-DIMAC_ILIQCONSTRES.json",
+   "registros": 75
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_ILIQCONSTTOT",
+   "arquivo": "dados/brutos/ipea-DIMAC_ILIQCONSTTOT.json",
+   "registros": 75
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_ILIQMAQE",
+   "arquivo": "dados/brutos/ipea-DIMAC_ILIQMAQE.json",
+   "registros": 75
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_ILIQTOT",
+   "arquivo": "dados/brutos/ipea-DIMAC_ILIQTOT.json",
+   "registros": 75
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC_ILIQTOT112",
+   "arquivo": "dados/brutos/ipea-DIMAC_ILIQTOT112.json",
+   "registros": 517
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC12_CF_DPR_CTR12",
+   "arquivo": "dados/brutos/ipea-DIMAC12_CF_DPR_CTR12.json",
+   "registros": 555
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC12_CF_DPR_MQEQ12",
+   "arquivo": "dados/brutos/ipea-DIMAC12_CF_DPR_MQEQ12.json",
+   "registros": 555
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC12_CF_DPR_OUT12",
+   "arquivo": "dados/brutos/ipea-DIMAC12_CF_DPR_OUT12.json",
+   "registros": 555
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC12_CF_DPR_TOT12",
+   "arquivo": "dados/brutos/ipea-DIMAC12_CF_DPR_TOT12.json",
+   "registros": 555
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC12_CF_ELC_CTR12",
+   "arquivo": "dados/brutos/ipea-DIMAC12_CF_ELC_CTR12.json",
+   "registros": 555
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC12_CF_ELC_MQEQ12",
+   "arquivo": "dados/brutos/ipea-DIMAC12_CF_ELC_MQEQ12.json",
+   "registros": 555
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC12_CF_ELC_OUT12",
+   "arquivo": "dados/brutos/ipea-DIMAC12_CF_ELC_OUT12.json",
+   "registros": 555
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC12_CF_ELC_TOT12",
+   "arquivo": "dados/brutos/ipea-DIMAC12_CF_ELC_TOT12.json",
+   "registros": 555
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC12_CF_INVBR_CTR12",
+   "arquivo": "dados/brutos/ipea-DIMAC12_CF_INVBR_CTR12.json",
+   "registros": 555
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC12_CF_INVBR_MQEQ12",
+   "arquivo": "dados/brutos/ipea-DIMAC12_CF_INVBR_MQEQ12.json",
+   "registros": 555
+  },
+  {
+   "grupo": "ipea",
+   "nome": "DIMAC12_CF_INVBR_OUT12",
+   "arquivo": "dados/brutos/ipea-DIMAC12_CF_INVBR_OUT12.json",
+   "registros": 555
   }
  ],
  "falhas": [
+  {
+   "grupo": "sgs",
+   "nome": "433 IPCA, variação mensal (%)",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/2025&dataFinal=31/12/2026",
+   "erro": "HTTPError: HTTP Error 304: Not Modified"
+  },
+  {
+   "grupo": "tesouro",
+   "nome": "detentores",
+   "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=detentores",
+   "erro": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+   "grupo": "tesouro",
+   "nome": "divida publica federal estoque",
+   "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=divida%20publica%20federal%20estoque",
+   "erro": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+   "grupo": "tesouro",
+   "nome": "relatorio mensal da divida",
+   "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=relatorio%20mensal%20da%20divida",
+   "erro": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+   "grupo": "tesouro",
+   "nome": "resultado do tesouro nacional",
+   "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=resultado%20do%20tesouro%20nacional",
+   "erro": "host www.tesourotransparente.gov.br desativado nesta execução após 3 falhas seguidas"
+  },
   {
    "grupo": "fred",
    "nome": "WALCL",
@@ -650,12 +974,6 @@
    "nome": "ECBASSETSW",
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBASSETSW",
    "erro": "host fred.stlouisfed.org desativado nesta execução após 3 falhas seguidas"
-  },
-  {
-   "grupo": "sgs",
-   "nome": "1848 Recolhimento compulsório sobre depósitos a prazo, saldo (conferir)",
-   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1848/dados?formato=json&dataInicial=01/01/2020&dataFinal=31/12/2024",
-   "erro": "HTTPError: HTTP Error 502: Bad Gateway"
   }
  ],
  "diagnostico": {
@@ -664,7 +982,7 @@
   "ftp.ibge.gov.br": 0,
   "olinda.bcb.gov.br": 0,
   "stats.bis.org": 1,
-  "www.tesourotransparente.gov.br": 0
+  "www.tesourotransparente.gov.br": 1
  },
- "fim": "2026-11-02T15:54:08Z"
+ "fim": "2026-11-30T23:00:51Z"
 }

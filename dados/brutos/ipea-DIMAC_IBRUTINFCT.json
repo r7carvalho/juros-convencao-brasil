@@ -1,7 +1,7 @@
 {
  "fonte": "Ipeadata",
  "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='DIMAC_IBRUTINFCT')",
- "coleta": "2026-11-23T22:37:56Z",
+ "coleta": "2026-11-30T22:51:14Z",
  "dados": [
   {
    "SERCODIGO": "DIMAC_IBRUTINFCT",

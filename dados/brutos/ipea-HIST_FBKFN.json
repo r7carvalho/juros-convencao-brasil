@@ -1,7 +1,7 @@
 {
  "fonte": "Ipeadata",
  "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='HIST_FBKFN')",
- "coleta": "2026-11-23T22:07:19Z",
+ "coleta": "2026-11-30T22:50:40Z",
  "dados": [
   {
    "SERCODIGO": "HIST_FBKFN",

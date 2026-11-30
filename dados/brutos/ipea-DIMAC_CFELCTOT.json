@@ -1,7 +1,7 @@
 {
  "fonte": "Ipeadata",
  "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='DIMAC_CFELCTOT')",
- "coleta": "2026-11-23T21:42:53Z",
+ "coleta": "2026-11-30T22:50:13Z",
  "dados": [
   {
    "SERCODIGO": "DIMAC_CFELCTOT",

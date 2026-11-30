@@ -1,7 +1,7 @@
 {
  "fonte": "Ipeadata",
  "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='DIMAC_ECFLIQCONSTNRESINF')",
- "coleta": "2026-11-23T22:31:49Z",
+ "coleta": "2026-11-30T22:51:09Z",
  "dados": [
   {
    "SERCODIGO": "DIMAC_ECFLIQCONSTNRESINF",
