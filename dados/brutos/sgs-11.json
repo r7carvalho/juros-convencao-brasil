@@ -4,7 +4,7 @@
  "descricao": "Selic over diária (% a.d.)",
  "pagina": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=11",
  "url_api": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.11/dados?formato=json",
- "coleta": "2026-11-30T22:41:15Z",
+ "coleta": "2026-12-07T22:57:25Z",
  "dados": [
   {
    "data": "04/06/1986",
@@ -40604,6 +40604,26 @@
   },
   {
    "data": "30/11/2026",
+   "valor": "0.050788"
+  },
+  {
+   "data": "01/12/2026",
+   "valor": "0.050788"
+  },
+  {
+   "data": "02/12/2026",
+   "valor": "0.050788"
+  },
+  {
+   "data": "03/12/2026",
+   "valor": "0.050788"
+  },
+  {
+   "data": "04/12/2026",
+   "valor": "0.050788"
+  },
+  {
+   "data": "07/12/2026",
    "valor": "0.050788"
   }
  ]

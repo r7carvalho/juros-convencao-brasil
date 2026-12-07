@@ -1,7 +1,7 @@
 {
  "fonte": "Ipeadata",
  "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='DIMAC12_CF_DPR_TOT12')",
- "coleta": "2026-11-30T22:51:24Z",
+ "coleta": "2026-12-07T23:07:03Z",
  "dados": [
   {
    "SERCODIGO": "DIMAC12_CF_DPR_TOT12",

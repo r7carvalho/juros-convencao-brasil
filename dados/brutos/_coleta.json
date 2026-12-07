@@ -1,5 +1,5 @@
 {
- "inicio": "2026-11-30T22:40:34Z",
+ "inicio": "2026-12-07T22:56:51Z",
  "ok": [
   {
    "grupo": "sgs",
@@ -11,31 +11,37 @@
    "grupo": "sgs",
    "nome": "11 Selic over diária (% a.d.)",
    "arquivo": "dados/brutos/sgs-11.json",
-   "registros": 10150
+   "registros": 10155
   },
   {
    "grupo": "sgs",
    "nome": "4189 Selic acumulada no mês anualizada base 252 (% a.a.)",
    "arquivo": "dados/brutos/sgs-4189.json",
-   "registros": 484
+   "registros": 485
   },
   {
    "grupo": "sgs",
    "nome": "4390 Selic acumulada no mês (% a.m.)",
    "arquivo": "dados/brutos/sgs-4390.json",
-   "registros": 484
+   "registros": 485
   },
   {
    "grupo": "sgs",
    "nome": "12 CDI diário (% a.d.)",
    "arquivo": "dados/brutos/sgs-12.json",
-   "registros": 10191
+   "registros": 10196
   },
   {
    "grupo": "sgs",
    "nome": "4391 CDI acumulado no mês (% a.m.)",
    "arquivo": "dados/brutos/sgs-4391.json",
-   "registros": 484
+   "registros": 485
+  },
+  {
+   "grupo": "sgs",
+   "nome": "433 IPCA, variação mensal (%)",
+   "arquivo": "dados/brutos/sgs-433.json",
+   "registros": 562
   },
   {
    "grupo": "sgs",
@@ -107,25 +113,25 @@
    "grupo": "sgs",
    "nome": "1 Dólar comercial PTAX venda, diário (R$/US$)",
    "arquivo": "dados/brutos/sgs-1.json",
-   "registros": 10525
+   "registros": 10530
   },
   {
    "grupo": "sgs",
    "nome": "3698 Dólar PTAX venda, média mensal (R$/US$)",
    "arquivo": "dados/brutos/sgs-3698.json",
-   "registros": 562
+   "registros": 563
   },
   {
    "grupo": "sgs",
    "nome": "11752 Taxa de câmbio real efetiva, IPCA, índice jun/1994=100",
    "arquivo": "dados/brutos/sgs-11752.json",
-   "registros": 464
+   "registros": 465
   },
   {
    "grupo": "sgs",
    "nome": "3546 Reservas internacionais, conceito liquidez, mensal (US$ milhões)",
    "arquivo": "dados/brutos/sgs-3546.json",
-   "registros": 562
+   "registros": 563
   },
   {
    "grupo": "sgs",
@@ -269,7 +275,7 @@
    "grupo": "sgs",
    "nome": "1178 Selic anualizada base 252, diária (% a.a.)",
    "arquivo": "dados/brutos/sgs-1178.json",
-   "registros": 10150
+   "registros": 10155
   },
   {
    "grupo": "sgs",
@@ -299,55 +305,55 @@
    "grupo": "focus",
    "nome": "anuais_ipca",
    "arquivo": "dados/brutos/focus-anuais_ipca.json",
-   "registros": 48962
+   "registros": 49012
   },
   {
    "grupo": "focus",
    "nome": "anuais_selic",
    "arquivo": "dados/brutos/focus-anuais_selic.json",
-   "registros": 39862
+   "registros": 39912
   },
   {
    "grupo": "focus",
    "nome": "anuais_pib",
    "arquivo": "dados/brutos/focus-anuais_pib.json",
-   "registros": 40010
+   "registros": 40060
   },
   {
    "grupo": "focus",
    "nome": "inflacao_12m",
    "arquivo": "dados/brutos/focus-inflacao_12m.json",
-   "registros": 19030
+   "registros": 19050
   },
   {
    "grupo": "focus",
    "nome": "anuais_cambio",
    "arquivo": "dados/brutos/focus-anuais_cambio.json",
-   "registros": 39685
+   "registros": 39735
   },
   {
    "grupo": "sidra",
    "nome": "pib_trimestral_correntes",
    "arquivo": "dados/brutos/sidra-pib_trimestral_correntes.json",
-   "registros": 2806
+   "registros": 2829
   },
   {
    "grupo": "sidra",
    "nome": "pib_trimestral_volume",
    "arquivo": "dados/brutos/sidra-pib_trimestral_volume.json",
-   "registros": 2684
+   "registros": 2706
   },
   {
    "grupo": "sidra",
    "nome": "pib_trimestral_volume_dessaz",
    "arquivo": "dados/brutos/sidra-pib_trimestral_volume_dessaz.json",
-   "registros": 2562
+   "registros": 2583
   },
   {
    "grupo": "sidra",
    "nome": "pib_trimestral_taxas",
    "arquivo": "dados/brutos/sidra-pib_trimestral_taxas.json",
-   "registros": 10736
+   "registros": 10824
   },
   {
    "grupo": "sidra",
@@ -380,10 +386,34 @@
    "registros": 51
   },
   {
+   "grupo": "tesouro",
+   "nome": "detentores",
+   "arquivo": "dados/brutos/tesouro-busca-detentores.json",
+   "registros": 0
+  },
+  {
+   "grupo": "tesouro",
+   "nome": "divida publica federal estoque",
+   "arquivo": "dados/brutos/tesouro-busca-divida-publica-federal-estoque.json",
+   "registros": 21
+  },
+  {
+   "grupo": "tesouro",
+   "nome": "relatorio mensal da divida",
+   "arquivo": "dados/brutos/tesouro-busca-relatorio-mensal-da-divida.json",
+   "registros": 18
+  },
+  {
+   "grupo": "tesouro",
+   "nome": "resultado do tesouro nacional",
+   "arquivo": "dados/brutos/tesouro-busca-resultado-do-tesouro-nacional.json",
+   "registros": 29
+  },
+  {
    "grupo": "bis",
    "nome": "politica_monetaria",
    "arquivo": "dados/brutos/bis-politica_monetaria.csv",
-   "registros": 10593
+   "registros": 10607
   },
   {
    "grupo": "bis",
@@ -886,36 +916,6 @@
  ],
  "falhas": [
   {
-   "grupo": "sgs",
-   "nome": "433 IPCA, variação mensal (%)",
-   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/2025&dataFinal=31/12/2026",
-   "erro": "HTTPError: HTTP Error 304: Not Modified"
-  },
-  {
-   "grupo": "tesouro",
-   "nome": "detentores",
-   "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=detentores",
-   "erro": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
-  },
-  {
-   "grupo": "tesouro",
-   "nome": "divida publica federal estoque",
-   "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=divida%20publica%20federal%20estoque",
-   "erro": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
-  },
-  {
-   "grupo": "tesouro",
-   "nome": "relatorio mensal da divida",
-   "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=relatorio%20mensal%20da%20divida",
-   "erro": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
-  },
-  {
-   "grupo": "tesouro",
-   "nome": "resultado do tesouro nacional",
-   "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=resultado%20do%20tesouro%20nacional",
-   "erro": "host www.tesourotransparente.gov.br desativado nesta execução após 3 falhas seguidas"
-  },
-  {
    "grupo": "fred",
    "nome": "WALCL",
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL",
@@ -982,7 +982,7 @@
   "ftp.ibge.gov.br": 0,
   "olinda.bcb.gov.br": 0,
   "stats.bis.org": 1,
-  "www.tesourotransparente.gov.br": 1
+  "www.tesourotransparente.gov.br": 0
  },
- "fim": "2026-11-30T23:00:51Z"
+ "fim": "2026-12-07T23:16:31Z"
 }

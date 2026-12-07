@@ -1,7 +1,7 @@
 {
  "fonte": "Tesouro Transparente (CKAN)",
  "url_api": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=divida%20publica%20federal%20estoque",
- "coleta": "2026-11-16T19:48:33Z",
+ "coleta": "2026-12-07T23:05:27Z",
  "pacotes": [
   {
    "nome": "estoque-da-divida-publica-federal",
@@ -214,22 +214,6 @@
    ]
   },
   {
-   "nome": "ds012",
-   "titulo": "Emissões Soberanas da Dívida Pública Federal Externa",
-   "recursos": [
-    {
-     "nome": "Metadados",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9d056822-5049-4e50-92ee-1c5b61236007/resource/d14a288c-5bac-418d-8aa0-8a36990b2129/download/metadados-emissoes-soberanas.pdf",
-     "formato": "PDF"
-    },
-    {
-     "nome": "Emissões soberanas da Dívida Pública Federal",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9d056822-5049-4e50-92ee-1c5b61236007/resource/5054eac3-36cb-4487-b218-88108d80a930/download/emissoes-soberanas.xlsx",
-     "formato": "XLSX"
-    }
-   ]
-  },
-  {
    "nome": "estoque-do-tesouro-direto",
    "titulo": "Estoque do Tesouro Direto",
    "recursos": [
@@ -242,6 +226,22 @@
      "nome": "Estoque do Tesouro Direto",
      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/4d4dac3b-96d2-4011-92c9-ddf7d8392622/resource/650cdc18-0513-4bb1-9222-003ad1c11ac7/download/estoquetesourodireto.csv",
      "formato": "CSV"
+    }
+   ]
+  },
+  {
+   "nome": "ds012",
+   "titulo": "Emissões Soberanas da Dívida Pública Federal Externa",
+   "recursos": [
+    {
+     "nome": "Metadados",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9d056822-5049-4e50-92ee-1c5b61236007/resource/d14a288c-5bac-418d-8aa0-8a36990b2129/download/metadados-emissoes-soberanas.pdf",
+     "formato": "PDF"
+    },
+    {
+     "nome": "Emissões soberanas da Dívida Pública Federal",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9d056822-5049-4e50-92ee-1c5b61236007/resource/5054eac3-36cb-4487-b218-88108d80a930/download/emissoes-soberanas.xlsx",
+     "formato": "XLSX"
     }
    ]
   },
@@ -429,7 +429,7 @@
    "recursos": [
     {
      "nome": "Resultado do Tesouro Nacional - Série Histórica - Mensal",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricajul26.xlsx",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
      "formato": "XLSX"
     },
     {

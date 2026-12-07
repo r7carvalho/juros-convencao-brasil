@@ -1,7 +1,7 @@
 {
  "fonte": "Ipeadata",
  "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='DIMAC_ECFLIQMAQE')",
- "coleta": "2026-11-30T22:51:10Z",
+ "coleta": "2026-12-07T23:06:49Z",
  "dados": [
   {
    "SERCODIGO": "DIMAC_ECFLIQMAQE",
