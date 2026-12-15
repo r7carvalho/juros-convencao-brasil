@@ -4,7 +4,7 @@
  "descricao": "Ibovespa, fechamento (pontos) (conferir)",
  "pagina": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=7",
  "url_api": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.7/dados?formato=json",
- "coleta": "2026-12-07T22:59:58Z",
+ "coleta": "2026-12-15T06:48:26Z",
  "dados": [
   {
    "data": "29/12/1989",

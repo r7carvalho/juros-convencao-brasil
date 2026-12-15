@@ -4,7 +4,7 @@
  "descricao": "Selic anualizada base 252, diária (% a.a.)",
  "pagina": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=1178",
  "url_api": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1178/dados?formato=json",
- "coleta": "2026-12-07T23:04:18Z",
+ "coleta": "2026-12-15T06:52:18Z",
  "dados": [
   {
    "data": "04/06/1986",
@@ -40624,6 +40624,26 @@
   },
   {
    "data": "07/12/2026",
+   "valor": "13.65"
+  },
+  {
+   "data": "08/12/2026",
+   "valor": "13.65"
+  },
+  {
+   "data": "09/12/2026",
+   "valor": "13.65"
+  },
+  {
+   "data": "10/12/2026",
+   "valor": "13.65"
+  },
+  {
+   "data": "11/12/2026",
+   "valor": "13.65"
+  },
+  {
+   "data": "14/12/2026",
    "valor": "13.65"
   }
  ]

@@ -1,7 +1,7 @@
 {
  "fonte": "Tesouro Transparente (CKAN)",
  "url_api": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=divida%20publica%20federal%20estoque",
- "coleta": "2026-12-07T23:05:27Z",
+ "coleta": "2026-12-15T06:56:03Z",
  "pacotes": [
   {
    "nome": "estoque-da-divida-publica-federal",

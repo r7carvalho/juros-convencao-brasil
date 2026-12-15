@@ -1,19 +1,8 @@
 {
  "fonte": "Tesouro Transparente (CKAN)",
  "url_api": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=resultado%20do%20tesouro%20nacional",
- "coleta": "2026-12-07T23:05:32Z",
+ "coleta": "2026-12-15T06:56:07Z",
  "pacotes": [
-  {
-   "nome": "seriestemporaisdotesouronacional",
-   "titulo": "Séries Temporais do Tesouro Nacional",
-   "recursos": [
-    {
-     "nome": "Séries Temporais do Tesouro Nacional",
-     "url": "https://www.tesourotransparente.gov.br/visualizacao/series-temporais-do-tesouro-nacional",
-     "formato": "Visualização"
-    }
-   ]
-  },
   {
    "nome": "resultado-do-tesouro-nacional",
    "titulo": "Resultado do Tesouro Nacional - Série Histórica",
@@ -42,6 +31,17 @@
      "nome": "API Séries Temporais",
      "url": "https://apiapex.tesouro.gov.br/aria/v1/series-temporais/docs",
      "formato": ""
+    }
+   ]
+  },
+  {
+   "nome": "seriestemporaisdotesouronacional",
+   "titulo": "Séries Temporais do Tesouro Nacional",
+   "recursos": [
+    {
+     "nome": "Séries Temporais do Tesouro Nacional",
+     "url": "https://www.tesourotransparente.gov.br/visualizacao/series-temporais-do-tesouro-nacional",
+     "formato": "Visualização"
     }
    ]
   },
@@ -610,6 +610,22 @@
    ]
   },
   {
+   "nome": "pvl-oc-cl",
+   "titulo": "Cronogramas de desembolso de operações de crédito contratadas por estados e municípios",
+   "recursos": [
+    {
+     "nome": "Link para a API",
+     "url": "http://apidatalake.tesouro.gov.br/docs/sadipem/#/Opera%C3%A7%C3%B5es%20Contratadas%20-%20Cronograma%20de%20Libera%C3%A7%C3%B5es",
+     "formato": "API"
+    },
+    {
+     "nome": "Metadados da API",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/a8275f7a-da51-485b-a16a-9c1031ca24e1/resource/0de9d645-2226-41d0-9082-24f423c62653/download/metadados-pvl-oc-cl.pdf",
+     "formato": "PDF"
+    }
+   ]
+  },
+  {
    "nome": "relatorio-de-subsidios-ao-bndes",
    "titulo": "Relatório de Subsídios ao BNDES",
    "recursos": [
@@ -701,22 +717,6 @@
    ]
   },
   {
-   "nome": "pvl-oc-cl",
-   "titulo": "Cronogramas de desembolso de operações de crédito contratadas por estados e municípios",
-   "recursos": [
-    {
-     "nome": "Link para a API",
-     "url": "http://apidatalake.tesouro.gov.br/docs/sadipem/#/Opera%C3%A7%C3%B5es%20Contratadas%20-%20Cronograma%20de%20Libera%C3%A7%C3%B5es",
-     "formato": "API"
-    },
-    {
-     "nome": "Metadados da API",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/a8275f7a-da51-485b-a16a-9c1031ca24e1/resource/0de9d645-2226-41d0-9082-24f423c62653/download/metadados-pvl-oc-cl.pdf",
-     "formato": "PDF"
-    }
-   ]
-  },
-  {
    "nome": "pvl-resumo-oc",
    "titulo": "Cronogramas de pagamento de operações de crédito contratadas e a contratar por estados e municípios",
    "recursos": [
@@ -754,7 +754,7 @@
    "recursos": [
     {
      "nome": "Consulta Pública Geral",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/25a770df-920e-4519-a172-65b84b14e643/resource/c9cbf4d5-8c68-4fa6-9224-afc34c006d11/download/sadipemconsultapublicageralbatch06122026.csv",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/25a770df-920e-4519-a172-65b84b14e643/resource/c9cbf4d5-8c68-4fa6-9224-afc34c006d11/download/sadipemconsultapublicageralbatch13122026.csv",
      "formato": "CSV"
     },
     {
@@ -913,22 +913,6 @@
    ]
   },
   {
-   "nome": "pvl-resumo-cdp",
-   "titulo": "Situação de estados e municípios no Cadastro da Dívida Pública (CDP) no momento da análise de operação de crédito",
-   "recursos": [
-    {
-     "nome": "Link para a API",
-     "url": "http://apidatalake.tesouro.gov.br/docs/sadipem/#/Resumo%20-%20Cadastro%20da%20D%C3%ADvida%20P%C3%BAblica%20(CDP)",
-     "formato": "API"
-    },
-    {
-     "nome": "Metadados da API",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/1a27227b-4f16-4c4d-8c89-50b88f7b3278/resource/43065465-cb6f-43f7-a18d-29d83a3ec058/download/metadados-pvl-resumo-cdp.pdf",
-     "formato": "PDF"
-    }
-   ]
-  },
-  {
    "nome": "limites-da-lrf-para-a-uniao-divida-consolidada-liquida-da-uniao",
    "titulo": "Limites da LRF para a União: Dívida Consolidada Líquida da União",
    "recursos": [
@@ -941,6 +925,22 @@
      "nome": "Dívida Consolidada Líquida da União - Quadrimestral - 2000-atual",
      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/26ee99d4-6f2e-49d3-bcca-21118508a87b/resource/90adbb1e-2d22-4398-ac09-29145b4cc89d/download/limites-da-lrf-para-a-uniao---divida-consolidada-liquida.csv",
      "formato": "CSV"
+    }
+   ]
+  },
+  {
+   "nome": "pvl-resumo-cdp",
+   "titulo": "Situação de estados e municípios no Cadastro da Dívida Pública (CDP) no momento da análise de operação de crédito",
+   "recursos": [
+    {
+     "nome": "Link para a API",
+     "url": "http://apidatalake.tesouro.gov.br/docs/sadipem/#/Resumo%20-%20Cadastro%20da%20D%C3%ADvida%20P%C3%BAblica%20(CDP)",
+     "formato": "API"
+    },
+    {
+     "nome": "Metadados da API",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/1a27227b-4f16-4c4d-8c89-50b88f7b3278/resource/43065465-cb6f-43f7-a18d-29d83a3ec058/download/metadados-pvl-resumo-cdp.pdf",
+     "formato": "PDF"
     }
    ]
   },

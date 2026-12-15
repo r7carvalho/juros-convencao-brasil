@@ -4,7 +4,7 @@
  "descricao": "Dívida líquida do setor público consolidado, % do PIB",
  "pagina": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=4513",
  "url_api": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json",
- "coleta": "2026-12-07T23:01:13Z",
+ "coleta": "2026-12-15T06:49:26Z",
  "dados": [
   {
    "data": "01/12/2001",
@@ -1108,7 +1108,7 @@
   },
   {
    "data": "01/11/2024",
-   "valor": "60.99"
+   "valor": "61.00"
   },
   {
    "data": "01/12/2024",
@@ -1116,91 +1116,91 @@
   },
   {
    "data": "01/01/2025",
-   "valor": "60.96"
+   "valor": "60.93"
   },
   {
    "data": "01/02/2025",
-   "valor": "61.13"
+   "valor": "61.05"
   },
   {
    "data": "01/03/2025",
-   "valor": "61.30"
+   "valor": "61.18"
   },
   {
    "data": "01/04/2025",
-   "valor": "61.25"
+   "valor": "61.12"
   },
   {
    "data": "01/05/2025",
-   "valor": "61.71"
+   "valor": "61.57"
   },
   {
    "data": "01/06/2025",
-   "valor": "62.60"
+   "valor": "62.44"
   },
   {
    "data": "01/07/2025",
-   "valor": "63.41"
+   "valor": "63.22"
   },
   {
    "data": "01/08/2025",
-   "valor": "64.05"
+   "valor": "63.81"
   },
   {
    "data": "01/09/2025",
-   "valor": "64.57"
+   "valor": "64.28"
   },
   {
    "data": "01/10/2025",
-   "valor": "64.69"
+   "valor": "64.35"
   },
   {
    "data": "01/11/2025",
-   "valor": "65.18"
+   "valor": "64.81"
   },
   {
    "data": "01/12/2025",
-   "valor": "65.24"
+   "valor": "64.84"
   },
   {
    "data": "01/01/2026",
-   "valor": "64.94"
+   "valor": "64.53"
   },
   {
    "data": "01/02/2026",
-   "valor": "65.46"
+   "valor": "65.04"
   },
   {
    "data": "01/03/2026",
-   "valor": "66.67"
+   "valor": "66.24"
   },
   {
    "data": "01/04/2026",
-   "valor": "67.13"
+   "valor": "66.68"
   },
   {
    "data": "01/05/2026",
-   "valor": "67.89"
+   "valor": "67.42"
   },
   {
    "data": "01/06/2026",
-   "valor": "68.49"
+   "valor": "68.01"
   },
   {
    "data": "01/07/2026",
-   "valor": "69.11"
+   "valor": "68.63"
   },
   {
    "data": "01/08/2026",
-   "valor": "69.32"
+   "valor": "68.87"
   },
   {
    "data": "01/09/2026",
-   "valor": "70.00"
+   "valor": "69.59"
   },
   {
    "data": "01/10/2026",
-   "valor": "69.70"
+   "valor": "69.34"
   }
  ]
 }

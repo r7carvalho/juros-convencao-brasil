@@ -1,7 +1,7 @@
 {
  "fonte": "Ipeadata",
  "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='DIMAC_ILIQTOT112')",
- "coleta": "2026-12-07T23:06:58Z",
+ "coleta": "2026-12-15T06:58:13Z",
  "dados": [
   {
    "SERCODIGO": "DIMAC_ILIQTOT112",
