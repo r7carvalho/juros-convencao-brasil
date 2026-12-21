@@ -1,7 +1,7 @@
 {
  "fonte": "Tesouro Transparente (CKAN)",
  "url_api": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=relatorio%20mensal%20da%20divida",
- "coleta": "2026-12-15T06:56:05Z",
+ "coleta": "2026-12-21T19:17:36Z",
  "pacotes": [
   {
    "nome": "relatorios-da-divida-contratual-da-uniao",
@@ -75,23 +75,7 @@
     },
     {
      "nome": "Estoque da Dívida Pública Federal",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0998f610-bc25-4ce3-b32c-a873447500c2/resource/b6280ed3-ef7e-4569-954a-bded97c2c8a1/download/estoquedpf.csv",
-     "formato": "CSV"
-    }
-   ]
-  },
-  {
-   "nome": "limites-da-lrf-para-a-uniao-divida-consolidada-liquida-da-uniao",
-   "titulo": "Limites da LRF para a União: Dívida Consolidada Líquida da União",
-   "recursos": [
-    {
-     "nome": "Metadados - Limites da LRF para a União - Dívida Consolidada Líquida",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/26ee99d4-6f2e-49d3-bcca-21118508a87b/resource/d71b6e17-dec9-4c50-8156-7b82c0b7d116/download/metadados---limites-da-lrf-para-a-uniao---divida-consolidada-liquida.pdf",
-     "formato": "PDF"
-    },
-    {
-     "nome": "Dívida Consolidada Líquida da União - Quadrimestral - 2000-atual",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/26ee99d4-6f2e-49d3-bcca-21118508a87b/resource/90adbb1e-2d22-4398-ac09-29145b4cc89d/download/limites-da-lrf-para-a-uniao---divida-consolidada-liquida.csv",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0998f610-bc25-4ce3-b32c-a873447500c2/resource/1be815eb-cde3-4e35-a985-cd8042856b5f/download/estoquedpf.csv",
      "formato": "CSV"
     }
    ]
@@ -149,6 +133,22 @@
    ]
   },
   {
+   "nome": "limites-da-lrf-para-a-uniao-divida-consolidada-liquida-da-uniao",
+   "titulo": "Limites da LRF para a União: Dívida Consolidada Líquida da União",
+   "recursos": [
+    {
+     "nome": "Metadados - Limites da LRF para a União - Dívida Consolidada Líquida",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/26ee99d4-6f2e-49d3-bcca-21118508a87b/resource/d71b6e17-dec9-4c50-8156-7b82c0b7d116/download/metadados---limites-da-lrf-para-a-uniao---divida-consolidada-liquida.pdf",
+     "formato": "PDF"
+    },
+    {
+     "nome": "Dívida Consolidada Líquida da União - Quadrimestral - 2000-atual",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/26ee99d4-6f2e-49d3-bcca-21118508a87b/resource/90adbb1e-2d22-4398-ac09-29145b4cc89d/download/limites-da-lrf-para-a-uniao---divida-consolidada-liquida.csv",
+     "formato": "CSV"
+    }
+   ]
+  },
+  {
    "nome": "ds018",
    "titulo": "Emissões Diretas de Títulos da Dívida Pública Mobiliária Federal interna - DPMFi",
    "recursos": [
@@ -186,22 +186,6 @@
    ]
   },
   {
-   "nome": "api-msc-patrimonial-entes",
-   "titulo": "Informações Patrimoniais da Matriz de Saldos Contábeis (MSC) dos Entes da Federação",
-   "recursos": [
-    {
-     "nome": "API Dados Abertos - MSC Patrimonial",
-     "url": "http://apidatalake.tesouro.gov.br/docs/siconfi/#/MSC%20-%20Patrimonial/get_msc_patrimonial",
-     "formato": "API"
-    },
-    {
-     "nome": "Metadados MSC Patrimonial",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0acb4523-7664-4a7c-90f8-52e098de4b86/resource/e9d64440-7a44-47f0-8457-06e4afadcc45/download/metadadosmscpatrimonial.pdf",
-     "formato": "PDF"
-    }
-   ]
-  },
-  {
    "nome": "api-extrato-entes",
    "titulo": "Extrato de Entregas dos Entes da Federação",
    "recursos": [
@@ -218,6 +202,22 @@
    ]
   },
   {
+   "nome": "api-msc-patrimonial-entes",
+   "titulo": "Informações Patrimoniais da Matriz de Saldos Contábeis (MSC) dos Entes da Federação",
+   "recursos": [
+    {
+     "nome": "API Dados Abertos - MSC Patrimonial",
+     "url": "http://apidatalake.tesouro.gov.br/docs/siconfi/#/MSC%20-%20Patrimonial/get_msc_patrimonial",
+     "formato": "API"
+    },
+    {
+     "nome": "Metadados MSC Patrimonial",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0acb4523-7664-4a7c-90f8-52e098de4b86/resource/e9d64440-7a44-47f0-8457-06e4afadcc45/download/metadadosmscpatrimonial.pdf",
+     "formato": "PDF"
+    }
+   ]
+  },
+  {
    "nome": "limites-da-lrf-para-a-uniao-garantias-concedidas",
    "titulo": "Limites da LRF para a União: Garantias Concedidas",
    "recursos": [
@@ -229,38 +229,6 @@
     {
      "nome": "Garantias Concedidas - Quadrimestral - 2000-atual",
      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/7e848b37-6d2a-487e-b306-083496446989/resource/3450f844-af95-4720-b79c-6d73fd58936b/download/limites-da-lrf-para-a-uniao---concessao-de-garantias.csv",
-     "formato": "CSV"
-    }
-   ]
-  },
-  {
-   "nome": "saldos-e-fluxos-de-recebimentos-dos-haveres-da-uniao-excetos-os-relacionados-a-entes-federacao",
-   "titulo": "Saldos e Fluxos de Recebimentos dos Haveres da União, Excetos os Relacionados a Entes da Federação",
-   "recursos": [
-    {
-     "nome": "Metadados",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/b68e2618-a8c3-44dd-9001-74f95a1a3839/resource/5d9f0256-fa5c-41af-bd66-9a8ef52af37a/download/metadadoshaverescofis.pdf",
-     "formato": "PDF"
-    },
-    {
-     "nome": "Saldos e Fluxos de Recebimentos dos Haveres da União, exceto os Relacionados a Entes da Federação",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/b68e2618-a8c3-44dd-9001-74f95a1a3839/resource/18415ca3-7c73-44d2-8e2e-a26f57df9638/download/tesouro-transparente-haveres-cofi-recebimentos-e-saldos-2018atualizado-ate-31102018.xlsx",
-     "formato": "XLSX"
-    }
-   ]
-  },
-  {
-   "nome": "limites-da-lrf-para-a-uniao-despesas-com-pessoal-do-poder-executivo-federal",
-   "titulo": "Limites da LRF para a União: Despesas com Pessoal do Poder Executivo Federal",
-   "recursos": [
-    {
-     "nome": "Metadados - Limites da LRF para a União Despesas com Pessoal",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/a49d6433-ab0b-41d2-bf79-4d16973831f3/resource/ccbabe2c-6929-49fb-aca4-482e91572b1f/download/metadados-limites-da-lrf-para-a-uniao-despesas-com-pessoal.pdf",
-     "formato": "PDF"
-    },
-    {
-     "nome": "Despesas com Pessoal do Poder Executivo Federal - Quadrimestral - 2000-atual",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/a49d6433-ab0b-41d2-bf79-4d16973831f3/resource/92580d1e-0e30-45c9-9aa1-7a05586a30da/download/limites-da-lrf-para-a-uniao---despesas-com-pessoal.csv",
      "formato": "CSV"
     }
    ]
@@ -288,6 +256,38 @@
      "nome": "Metadados",
      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/4d6b967d-1bc5-4f80-92ba-05e4498c111a/resource/8f6a695e-f46d-442e-9570-95e43f88bc09/download/metadados.pdf",
      "formato": "PDF"
+    }
+   ]
+  },
+  {
+   "nome": "limites-da-lrf-para-a-uniao-despesas-com-pessoal-do-poder-executivo-federal",
+   "titulo": "Limites da LRF para a União: Despesas com Pessoal do Poder Executivo Federal",
+   "recursos": [
+    {
+     "nome": "Metadados - Limites da LRF para a União Despesas com Pessoal",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/a49d6433-ab0b-41d2-bf79-4d16973831f3/resource/ccbabe2c-6929-49fb-aca4-482e91572b1f/download/metadados-limites-da-lrf-para-a-uniao-despesas-com-pessoal.pdf",
+     "formato": "PDF"
+    },
+    {
+     "nome": "Despesas com Pessoal do Poder Executivo Federal - Quadrimestral - 2000-atual",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/a49d6433-ab0b-41d2-bf79-4d16973831f3/resource/92580d1e-0e30-45c9-9aa1-7a05586a30da/download/limites-da-lrf-para-a-uniao---despesas-com-pessoal.csv",
+     "formato": "CSV"
+    }
+   ]
+  },
+  {
+   "nome": "saldos-e-fluxos-de-recebimentos-dos-haveres-da-uniao-excetos-os-relacionados-a-entes-federacao",
+   "titulo": "Saldos e Fluxos de Recebimentos dos Haveres da União, Excetos os Relacionados a Entes da Federação",
+   "recursos": [
+    {
+     "nome": "Metadados",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/b68e2618-a8c3-44dd-9001-74f95a1a3839/resource/5d9f0256-fa5c-41af-bd66-9a8ef52af37a/download/metadadoshaverescofis.pdf",
+     "formato": "PDF"
+    },
+    {
+     "nome": "Saldos e Fluxos de Recebimentos dos Haveres da União, exceto os Relacionados a Entes da Federação",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/b68e2618-a8c3-44dd-9001-74f95a1a3839/resource/18415ca3-7c73-44d2-8e2e-a26f57df9638/download/tesouro-transparente-haveres-cofi-recebimentos-e-saldos-2018atualizado-ate-31102018.xlsx",
+     "formato": "XLSX"
     }
    ]
   },

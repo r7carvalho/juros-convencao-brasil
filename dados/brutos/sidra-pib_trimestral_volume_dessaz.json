@@ -1,7 +1,7 @@
 {
  "fonte": "IBGE, SIDRA",
  "url_api": "https://apisidra.ibge.gov.br/values/t/1621/n1/all/v/all/p/all/c11255/all",
- "coleta": "2026-12-15T06:53:02Z",
+ "coleta": "2026-12-21T19:17:15Z",
  "dados": [
   {
    "NC": "Nível Territorial (Código)",

@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-15T06:44:22Z",
+ "inicio": "2026-12-21T19:05:05Z",
  "ok": [
   {
    "grupo": "sgs",
@@ -11,7 +11,7 @@
    "grupo": "sgs",
    "nome": "11 Selic over diária (% a.d.)",
    "arquivo": "dados/brutos/sgs-11.json",
-   "registros": 10160
+   "registros": 10164
   },
   {
    "grupo": "sgs",
@@ -29,7 +29,7 @@
    "grupo": "sgs",
    "nome": "12 CDI diário (% a.d.)",
    "arquivo": "dados/brutos/sgs-12.json",
-   "registros": 10201
+   "registros": 10206
   },
   {
    "grupo": "sgs",
@@ -113,7 +113,7 @@
    "grupo": "sgs",
    "nome": "1 Dólar comercial PTAX venda, diário (R$/US$)",
    "arquivo": "dados/brutos/sgs-1.json",
-   "registros": 10535
+   "registros": 10540
   },
   {
    "grupo": "sgs",
@@ -275,7 +275,7 @@
    "grupo": "sgs",
    "nome": "1178 Selic anualizada base 252, diária (% a.a.)",
    "arquivo": "dados/brutos/sgs-1178.json",
-   "registros": 10160
+   "registros": 10164
   },
   {
    "grupo": "sgs",
@@ -305,31 +305,31 @@
    "grupo": "focus",
    "nome": "anuais_ipca",
    "arquivo": "dados/brutos/focus-anuais_ipca.json",
-   "registros": 49062
+   "registros": 49112
   },
   {
    "grupo": "focus",
    "nome": "anuais_selic",
    "arquivo": "dados/brutos/focus-anuais_selic.json",
-   "registros": 39962
+   "registros": 40012
   },
   {
    "grupo": "focus",
    "nome": "anuais_pib",
    "arquivo": "dados/brutos/focus-anuais_pib.json",
-   "registros": 40110
+   "registros": 40160
   },
   {
    "grupo": "focus",
    "nome": "inflacao_12m",
    "arquivo": "dados/brutos/focus-inflacao_12m.json",
-   "registros": 19070
+   "registros": 19090
   },
   {
    "grupo": "focus",
    "nome": "anuais_cambio",
    "arquivo": "dados/brutos/focus-anuais_cambio.json",
-   "registros": 39785
+   "registros": 39835
   },
   {
    "grupo": "sidra",
@@ -912,96 +912,77 @@
    "nome": "DIMAC12_CF_INVBR_OUT12",
    "arquivo": "dados/brutos/ipea-DIMAC12_CF_INVBR_OUT12.json",
    "registros": 555
-  },
-  {
-   "grupo": "fred",
-   "nome": "WALCL Ativos totais do Fed (US$ milhões, semanal)",
-   "arquivo": "dados/brutos/fred-WALCL.json",
-   "registros": 1252
-  },
-  {
-   "grupo": "fred",
-   "nome": "GDP PIB nominal dos EUA (US$ bilhões, trimestral, anualizado)",
-   "arquivo": "dados/brutos/fred-GDP.json",
-   "registros": 319
-  },
-  {
-   "grupo": "fred",
-   "nome": "BOGMBASE Base monetária dos EUA (US$ milhões)",
-   "arquivo": "dados/brutos/fred-BOGMBASE.json",
-   "registros": 814
-  },
-  {
-   "grupo": "fred",
-   "nome": "M2SL M2 dos EUA (US$ bilhões)",
-   "arquivo": "dados/brutos/fred-M2SL.json",
-   "registros": 814
-  },
-  {
-   "grupo": "fred",
-   "nome": "M2V Velocidade de M2 dos EUA",
-   "arquivo": "dados/brutos/fred-M2V.json",
-   "registros": 271
-  },
-  {
-   "grupo": "fred",
-   "nome": "CPIAUCSL CPI dos EUA (índice)",
-   "arquivo": "dados/brutos/fred-CPIAUCSL.json",
-   "registros": 958
-  },
-  {
-   "grupo": "fred",
-   "nome": "PCEPILFE Núcleo do PCE dos EUA (índice)",
-   "arquivo": "dados/brutos/fred-PCEPILFE.json",
-   "registros": 814
-  },
-  {
-   "grupo": "fred",
-   "nome": "DFII10 Rendimento do título indexado de 10 anos dos EUA (TIPS, %)",
-   "arquivo": "dados/brutos/fred-DFII10.json",
-   "registros": 5990
-  },
-  {
-   "grupo": "fred",
-   "nome": "DGS10 Rendimento do título de 10 anos dos EUA (%)",
-   "arquivo": "dados/brutos/fred-DGS10.json",
-   "registros": 16221
-  },
-  {
-   "grupo": "fred",
-   "nome": "ECBASSETSW Ativos totais do Eurosistema (€ milhões, semanal)",
-   "arquivo": "dados/brutos/fred-ECBASSETSW.json",
-   "registros": 1458
   }
  ],
  "falhas": [
   {
-   "grupo": "scn",
-   "nome": "https://ftp.ibge.gov.br/Contas_Nacionais/Sistema_de_Contas_Nacionais/2023/",
-   "url": "https://ftp.ibge.gov.br/Contas_Nacionais/Sistema_de_Contas_Nacionais/2023/",
-   "erro": "URLError: <urlopen error timed out>"
+   "grupo": "fred",
+   "nome": "WALCL",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL",
+   "erro": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-   "grupo": "scn",
-   "nome": "https://ftp.ibge.gov.br/Contas_Nacionais/Sistema_de_Contas_Nacionais/2022/",
-   "url": "https://ftp.ibge.gov.br/Contas_Nacionais/Sistema_de_Contas_Nacionais/2022/",
-   "erro": "URLError: <urlopen error timed out>"
+   "grupo": "fred",
+   "nome": "GDP",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP",
+   "erro": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "grupo": "fred",
+   "nome": "BOGMBASE",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOGMBASE",
+   "erro": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "grupo": "fred",
+   "nome": "M2SL",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL",
+   "erro": "host fred.stlouisfed.org desativado nesta execução após 3 falhas seguidas"
+  },
+  {
+   "grupo": "fred",
+   "nome": "M2V",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2V",
+   "erro": "host fred.stlouisfed.org desativado nesta execução após 3 falhas seguidas"
+  },
+  {
+   "grupo": "fred",
+   "nome": "CPIAUCSL",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
+   "erro": "host fred.stlouisfed.org desativado nesta execução após 3 falhas seguidas"
+  },
+  {
+   "grupo": "fred",
+   "nome": "PCEPILFE",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
+   "erro": "host fred.stlouisfed.org desativado nesta execução após 3 falhas seguidas"
+  },
+  {
+   "grupo": "fred",
+   "nome": "DFII10",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
+   "erro": "host fred.stlouisfed.org desativado nesta execução após 3 falhas seguidas"
+  },
+  {
+   "grupo": "fred",
+   "nome": "DGS10",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+   "erro": "host fred.stlouisfed.org desativado nesta execução após 3 falhas seguidas"
+  },
+  {
+   "grupo": "fred",
+   "nome": "ECBASSETSW",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBASSETSW",
+   "erro": "host fred.stlouisfed.org desativado nesta execução após 3 falhas seguidas"
   }
  ],
  "diagnostico": {
-  "api.bcb.gov.br": 0,
+  "api.bcb.gov.br": 1,
   "apisidra.ibge.gov.br": 0,
-  "ftp.ibge.gov.br": 1,
+  "ftp.ibge.gov.br": 0,
   "olinda.bcb.gov.br": 0,
   "stats.bis.org": 1,
   "www.tesourotransparente.gov.br": 0
  },
- "avisos": [
-  {
-   "serie": 433,
-   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/1995&dataFinal=31/12/1999",
-   "resposta": "<?xml version=\"1.0\" encoding=\"pt-br\"?>\r\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\r\n  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lan"
-  }
- ],
- "fim": "2026-12-15T06:58:29Z"
+ "fim": "2026-12-21T19:19:44Z"
 }

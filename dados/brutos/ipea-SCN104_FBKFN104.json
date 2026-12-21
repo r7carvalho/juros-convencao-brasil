@@ -1,7 +1,7 @@
 {
  "fonte": "Ipeadata",
  "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='SCN104_FBKFN104')",
- "coleta": "2026-12-15T06:57:38Z",
+ "coleta": "2026-12-21T19:18:42Z",
  "dados": [
   {
    "SERCODIGO": "SCN104_FBKFN104",

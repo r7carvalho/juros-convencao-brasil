@@ -1,7 +1,7 @@
 {
  "fonte": "Tesouro Transparente (CKAN)",
  "url_api": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=divida%20publica%20federal%20estoque",
- "coleta": "2026-12-15T06:56:03Z",
+ "coleta": "2026-12-21T19:17:34Z",
  "pacotes": [
   {
    "nome": "estoque-da-divida-publica-federal",
@@ -19,7 +19,7 @@
     },
     {
      "nome": "Estoque da Dívida Pública Federal",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0998f610-bc25-4ce3-b32c-a873447500c2/resource/b6280ed3-ef7e-4569-954a-bded97c2c8a1/download/estoquedpf.csv",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0998f610-bc25-4ce3-b32c-a873447500c2/resource/1be815eb-cde3-4e35-a985-cd8042856b5f/download/estoquedpf.csv",
      "formato": "CSV"
     }
    ]
@@ -53,6 +53,22 @@
      "nome": "Estoque da Dívida - Por Credor",
      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/0e763dcf-c7f9-4928-aa3d-61318de7141f/resource/f9a981c0-6281-43b2-9238-5270eacd4a77/download/relatorio-estoque-final.csv",
      "formato": "CSV"
+    }
+   ]
+  },
+  {
+   "nome": "emissoes-e-resgates-divida-publica-federal",
+   "titulo": "Emissões e Resgates - Dívida Pública Federal",
+   "recursos": [
+    {
+     "nome": "Metadados - Emissões e Resgates da DPF",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/48a31b6b-034a-473b-be7d-228be30437a1/resource/8bd48230-db6e-4e6b-8001-9117540ea32f/download/metadadosemissoeseresgatesdadpf.pdf",
+     "formato": "PDF"
+    },
+    {
+     "nome": "Emissões e Resgates da Dívida Pública Federal",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/48a31b6b-034a-473b-be7d-228be30437a1/resource/bf69babd-ac07-40ce-90ff-c8e07ec8c8bf/download/emissoes-e-resgates---divida-publica-federal.xlsx",
+     "formato": "XLSX"
     }
    ]
   },
@@ -198,17 +214,17 @@
    ]
   },
   {
-   "nome": "emissoes-e-resgates-divida-publica-federal",
-   "titulo": "Emissões e Resgates - Dívida Pública Federal",
+   "nome": "ds012",
+   "titulo": "Emissões Soberanas da Dívida Pública Federal Externa",
    "recursos": [
     {
-     "nome": "Metadados - Emissões e Resgates da DPF",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/48a31b6b-034a-473b-be7d-228be30437a1/resource/8bd48230-db6e-4e6b-8001-9117540ea32f/download/metadadosemissoeseresgatesdadpf.pdf",
+     "nome": "Metadados",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9d056822-5049-4e50-92ee-1c5b61236007/resource/d14a288c-5bac-418d-8aa0-8a36990b2129/download/metadados-emissoes-soberanas.pdf",
      "formato": "PDF"
     },
     {
-     "nome": "Emissões e Resgates da Dívida Pública Federal",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/48a31b6b-034a-473b-be7d-228be30437a1/resource/bf69babd-ac07-40ce-90ff-c8e07ec8c8bf/download/emissoes-e-resgates---divida-publica-federal.xlsx",
+     "nome": "Emissões soberanas da Dívida Pública Federal",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9d056822-5049-4e50-92ee-1c5b61236007/resource/5054eac3-36cb-4487-b218-88108d80a930/download/emissoes-soberanas.xlsx",
      "formato": "XLSX"
     }
    ]
@@ -226,22 +242,6 @@
      "nome": "Estoque do Tesouro Direto",
      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/4d4dac3b-96d2-4011-92c9-ddf7d8392622/resource/650cdc18-0513-4bb1-9222-003ad1c11ac7/download/estoquetesourodireto.csv",
      "formato": "CSV"
-    }
-   ]
-  },
-  {
-   "nome": "ds012",
-   "titulo": "Emissões Soberanas da Dívida Pública Federal Externa",
-   "recursos": [
-    {
-     "nome": "Metadados",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9d056822-5049-4e50-92ee-1c5b61236007/resource/d14a288c-5bac-418d-8aa0-8a36990b2129/download/metadados-emissoes-soberanas.pdf",
-     "formato": "PDF"
-    },
-    {
-     "nome": "Emissões soberanas da Dívida Pública Federal",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9d056822-5049-4e50-92ee-1c5b61236007/resource/5054eac3-36cb-4487-b218-88108d80a930/download/emissoes-soberanas.xlsx",
-     "formato": "XLSX"
     }
    ]
   },

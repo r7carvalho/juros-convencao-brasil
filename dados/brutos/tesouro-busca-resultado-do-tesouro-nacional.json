@@ -1,7 +1,7 @@
 {
  "fonte": "Tesouro Transparente (CKAN)",
  "url_api": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_search?rows=50&q=resultado%20do%20tesouro%20nacional",
- "coleta": "2026-12-15T06:56:07Z",
+ "coleta": "2026-12-21T19:17:39Z",
  "pacotes": [
   {
    "nome": "resultado-do-tesouro-nacional",
@@ -253,22 +253,6 @@
    ]
   },
   {
-   "nome": "metas-paf",
-   "titulo": "Cumprimento de Metas do PAF",
-   "recursos": [
-    {
-     "nome": "Metas",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/d76a2095-9940-4433-976a-dc772128e264/resource/92735314-8c6d-4746-9558-2d78e809350d/download/metas-dos-paf.csv",
-     "formato": "CSV"
-    },
-    {
-     "nome": "Metadados",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/d76a2095-9940-4433-976a-dc772128e264/resource/14602206-e13c-4343-8b80-4d23c8c0bd26/download/metadados.pdf",
-     "formato": "PDF"
-    }
-   ]
-  },
-  {
    "nome": "divida-consolidada-estados",
    "titulo": "Dívida Consolidada dos Estados e do Distrito Federal",
    "recursos": [
@@ -280,6 +264,22 @@
     {
      "nome": "Metadados",
      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/01aa8c02-4f77-4fcf-a850-ff8f13decb00/resource/907dda46-d45b-4ae7-8420-76e7a313313d/download/metadados.pdf",
+     "formato": "PDF"
+    }
+   ]
+  },
+  {
+   "nome": "metas-paf",
+   "titulo": "Cumprimento de Metas do PAF",
+   "recursos": [
+    {
+     "nome": "Metas",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/d76a2095-9940-4433-976a-dc772128e264/resource/92735314-8c6d-4746-9558-2d78e809350d/download/metas-dos-paf.csv",
+     "formato": "CSV"
+    },
+    {
+     "nome": "Metadados",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/d76a2095-9940-4433-976a-dc772128e264/resource/14602206-e13c-4343-8b80-4d23c8c0bd26/download/metadados.pdf",
      "formato": "PDF"
     }
    ]
@@ -626,6 +626,38 @@
    ]
   },
   {
+   "nome": "pvl-resumo-oc",
+   "titulo": "Cronogramas de pagamento de operações de crédito contratadas e a contratar por estados e municípios",
+   "recursos": [
+    {
+     "nome": "Link para a API",
+     "url": "http://apidatalake.tesouro.gov.br/docs/sadipem/#/Resumo%20-%20Cronograma%20de%20Pagamentos",
+     "formato": "API"
+    },
+    {
+     "nome": "Metadados da API",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/d30c6d42-ec2b-453c-88ce-8dffab7c7f92/resource/95ce2f03-6514-4b24-a08d-15c650dd8871/download/metadados-pvl-resumo-cp.pdf",
+     "formato": "PDF"
+    }
+   ]
+  },
+  {
+   "nome": "pvl-oc-cambio",
+   "titulo": "Taxas de câmbio utilizadas nos cronogramas de pagamento das operações de crédito contratadas por estados e municípios",
+   "recursos": [
+    {
+     "nome": "Link para a API",
+     "url": "http://apidatalake.tesouro.gov.br/docs/sadipem/#/Opera%C3%A7%C3%B5es%20Contratadas%20-%20Taxas%20de%20C%C3%A2mbio",
+     "formato": "API"
+    },
+    {
+     "nome": "Metadados da API",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/704014f0-0a79-4306-8c49-1c2f65d3d0bc/resource/5563b0ad-b203-40c9-a358-0d27c7054de2/download/metadados-pvl-oc-cambio.pdf",
+     "formato": "PDF"
+    }
+   ]
+  },
+  {
    "nome": "relatorio-de-subsidios-ao-bndes",
    "titulo": "Relatório de Subsídios ao BNDES",
    "recursos": [
@@ -717,44 +749,12 @@
    ]
   },
   {
-   "nome": "pvl-resumo-oc",
-   "titulo": "Cronogramas de pagamento de operações de crédito contratadas e a contratar por estados e municípios",
-   "recursos": [
-    {
-     "nome": "Link para a API",
-     "url": "http://apidatalake.tesouro.gov.br/docs/sadipem/#/Resumo%20-%20Cronograma%20de%20Pagamentos",
-     "formato": "API"
-    },
-    {
-     "nome": "Metadados da API",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/d30c6d42-ec2b-453c-88ce-8dffab7c7f92/resource/95ce2f03-6514-4b24-a08d-15c650dd8871/download/metadados-pvl-resumo-cp.pdf",
-     "formato": "PDF"
-    }
-   ]
-  },
-  {
-   "nome": "pvl-oc-cambio",
-   "titulo": "Taxas de câmbio utilizadas nos cronogramas de pagamento das operações de crédito contratadas por estados e municípios",
-   "recursos": [
-    {
-     "nome": "Link para a API",
-     "url": "http://apidatalake.tesouro.gov.br/docs/sadipem/#/Opera%C3%A7%C3%B5es%20Contratadas%20-%20Taxas%20de%20C%C3%A2mbio",
-     "formato": "API"
-    },
-    {
-     "nome": "Metadados da API",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/704014f0-0a79-4306-8c49-1c2f65d3d0bc/resource/5563b0ad-b203-40c9-a358-0d27c7054de2/download/metadados-pvl-oc-cambio.pdf",
-     "formato": "PDF"
-    }
-   ]
-  },
-  {
    "nome": "operacoes-copem",
    "titulo": "Análises de operações de crédito de estados e municípios",
    "recursos": [
     {
      "nome": "Consulta Pública Geral",
-     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/25a770df-920e-4519-a172-65b84b14e643/resource/c9cbf4d5-8c68-4fa6-9224-afc34c006d11/download/sadipemconsultapublicageralbatch13122026.csv",
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/25a770df-920e-4519-a172-65b84b14e643/resource/c9cbf4d5-8c68-4fa6-9224-afc34c006d11/download/sadipemconsultapublicageralbatch20122026.csv",
      "formato": "CSV"
     },
     {
